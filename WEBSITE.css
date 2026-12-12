@@ -1,0 +1,1908 @@
+.home-container1.home-container1 {
+  width: 100%;
+  display: flex;
+  overflow: visible;
+  min-height: 100vh;
+  align-items: flex-start;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.home-thq-home-elm.home-thq-home-elm {
+  width: 100%;
+  height: auto;
+  display: flex;
+  overflow: visible;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+  background-color: rgba(248, 244, 234, 1);
+}
+
+.home-thq-navigation-elm.home-thq-navigation-elm {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  min-height: 72px;
+  padding: 0 72px;
+  overflow: visible;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(217, 208, 193, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  justify-content: space-between;
+  background-color: rgba(248, 244, 234, 0.97);
+  backdrop-filter: blur(12px);
+}
+
+.home-thq-primarynavigation-elm.home-thq-primarynavigation-elm {
+  position: relative;
+  z-index: 1;
+  gap: 36px;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+}
+
+.home-thq-homenavigation-elm.home-thq-homenavigation-elm {
+  gap: 7px;
+  display: flex;
+  padding: 9px 0 0;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-text-elm10.home-thq-text-elm10 {
+  color: rgb(0, 0, 0);
+  height: auto;
+  font-size: 14px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-activeindicator-elm1.home-thq-activeindicator-elm1 {
+  width: auto;
+  height: 1px;
+  align-self: stretch;
+}
+
+.home-thq-menunavigation-elm.home-thq-menunavigation-elm {
+  gap: 7px;
+  display: flex;
+  padding: 9px 0 0;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-text-elm11.home-thq-text-elm11 {
+  color: rgb(0, 0, 0);
+  height: auto;
+  font-size: 14px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-activeindicator-elm2.home-thq-activeindicator-elm2 {
+  width: auto;
+  height: 1px;
+  opacity: 0.00;
+  align-self: stretch;
+}
+
+.home-thq-aboutusnavigation-elm.home-thq-aboutusnavigation-elm {
+  gap: 7px;
+  display: flex;
+  padding: 9px 0 0;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-activeindicator-elm3.home-thq-activeindicator-elm3 {
+  width: auto;
+  height: 1px;
+  opacity: 0.00;
+  align-self: stretch;
+}
+
+.home-thq-contactnavigation-elm.home-thq-contactnavigation-elm {
+  gap: 7px;
+  display: flex;
+  padding: 9px 0 0;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-activeindicator-elm4.home-thq-activeindicator-elm4 {
+  width: auto;
+  height: 1px;
+  opacity: 0.00;
+  align-self: stretch;
+}
+
+.home-thq-text-elm12.home-thq-text-elm12 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  flex-grow: 0;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  white-space: nowrap;
+  font-style: Regular;
+  text-align: center;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+
+.mobile-menu-icon {
+  display: flex;
+  width: 22px;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mobile-menu-icon span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+}
+
+.home-thq-text-elm13.home-thq-text-elm13 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 9px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-container2.home-container2 {
+  flex: 0 0 auto;
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.home-thq-homepageheading-elm.home-thq-homepageheading-elm {
+  gap: 8px;
+  display: flex;
+  padding: 28px 72px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-text-elm14.home-thq-text-elm14 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 11px;
+  font-style: Semi Bold;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm15.home-thq-text-elm15 {
+  color: rgb(50, 42, 35);
+  height: auto;
+  font-size: clamp(36px, 5vw, 56px);
+  font-style: Regular;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: 110%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-welcomeandordering-elm.home-thq-welcomeandordering-elm {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-mainhero-elm.home-thq-mainhero-elm {
+  gap: clamp(24px, 4vw, 48px);
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  display: grid;
+  padding: 0 clamp(24px, 6.25vw, 72px);
+  overflow: visible;
+  align-self: stretch;
+  align-items: center;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  flex-shrink: 1;
+}
+
+.home-thq-heromessage-elm.home-thq-heromessage-elm {
+  gap: 30px;
+  width: 100%;
+  min-width: 0;
+  max-width: 588px;
+  display: flex;
+  overflow: visible;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.home-thq-text-elm16.home-thq-text-elm16 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 11px;
+  font-style: Semi Bold;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm17.home-thq-text-elm17 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: clamp(52px, 8.5vw, 98px);
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: 101.99999809265137%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm18.home-thq-text-elm18 {
+  color: rgb(119, 109, 97);
+  width: min(100%, 445px);
+  height: auto;
+  font-size: 16px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: 170%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-container3.home-container3 {
+  flex: 0 0 auto;
+  width: auto;
+  height: 54px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.home-container4.home-container4 {
+  flex: 0 0 auto;
+  width: auto;
+  height: 54px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.home-thq-bookyourtable-now-elm.home-thq-bookyourtable-now-elm {
+  gap: 28px;
+  height: 54px;
+  display: flex;
+  padding: 0 24px;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 100px;
+  background-color: rgba(184, 55, 37, 1);
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.home-thq-text-elm19.home-thq-text-elm19 {
+  color: rgba(248, 244, 234, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Semi Bold;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.reservation-cta-arrow {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.home-thq-arrowupright-elm1.home-thq-arrowupright-elm1 {
+  width: 18px;
+  height: 18px;
+}
+
+.home-container5.home-container5 {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.home-container6.home-container6 {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.home-thq-heroactions-elm.home-thq-heroactions-elm {
+  gap: 24px;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+}
+
+.home-container7.home-container7 {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-thq-text-elm20.home-thq-text-elm20 {
+  color: rgba(248, 244, 234, 1);
+  height: auto;
+  font-size: 14px;
+  font-style: Semi Bold;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-arrowupright-elm2.home-thq-arrowupright-elm2 {
+  width: 18px;
+  height: 18px;
+}
+
+.home-thq-text-elm21.home-thq-text-elm21 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  font-size: 13px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: underline;
+}
+
+.home-thq-primarynavigation-elm a:focus-visible,
+.home-thq-text-elm12:focus-visible,
+.home-thq-text-elm21:focus-visible,
+.home-thq-bookyourtable-now-elm:focus-visible,
+.reservation-footer-button:focus-visible,
+.reservation-dialog button:focus-visible,
+.reservation-dialog input:focus-visible,
+.reservation-dialog select:focus-visible,
+.reservation-dialog textarea:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.home-thq-bookyourtable-now-elm:hover,
+.reservation-footer-button:hover,
+.reservation-submit:hover,
+.reservation-close:hover {
+  border-color: #000;
+  background-color: #000;
+  color: #fff;
+}
+
+.home-thq-primarynavigation-elm a:hover,
+.home-thq-text-elm12:hover,
+.home-thq-text-elm21:hover {
+  color: #000;
+}
+
+.reservation-footer-button {
+  padding: 14px 20px;
+  border: 1px solid rgba(248, 244, 234, 0.75);
+  background-color: rgb(184, 55, 37);
+  color: rgba(248, 244, 234, 1);
+  cursor: pointer;
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.home-thq-availability-elm.home-thq-availability-elm {
+  gap: 8px;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+}
+
+.home-thq-openindicator-elm.home-thq-openindicator-elm {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: #6b8c55;
+}
+
+.home-thq-text-elm22.home-thq-text-elm22 {
+  color: rgb(119, 109, 97);
+  height: auto;
+  font-size: 11px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+#home,
+#menu {
+  scroll-margin-top: 80px;
+}
+
+.home-thq-herofoodcomposition-elm.home-thq-herofoodcomposition-elm {
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  display: flex;
+  overflow: visible;
+  position: relative;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.home-thq-kitchenseal-elm.home-thq-kitchenseal-elm {
+  gap: 5px;
+  width: 130px;
+  height: 135px;
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(184, 55, 37, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 100px;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgba(248, 244, 234, 1);
+}
+
+.home-thq-text-elm23.home-thq-text-elm23 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 9px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm24.home-thq-text-elm24 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 29px;
+  font-style: italic;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm25.home-thq-text-elm25 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 9px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-image.home-image {
+  width: min(100%, 611px);
+  border: 1px solid rgba(184, 55, 37, 1);
+  height: auto;
+  aspect-ratio: 1.55 / 1;
+  box-sizing: border-box;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.home-thq-dishannotation-elm.home-thq-dishannotation-elm {
+  gap: 12px;
+  display: flex;
+  z-index: 2;
+  align-self: flex-end;
+  margin-top: 18px;
+  overflow: hidden;
+  align-items: center;
+}
+
+.home-thq-annotationrule-elm.home-thq-annotationrule-elm {
+  width: 48px;
+  height: 1px;
+  flex-shrink: 0;
+  background-color: rgba(184, 55, 37, 0.6);
+}
+
+.home-thq-text-elm26.home-thq-text-elm26 {
+  color: rgb(184, 55, 37);
+  width: 199px;
+  height: auto;
+  font-size: 11px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-orderingdetails-elm.home-thq-orderingdetails-elm {
+  display: flex;
+  padding: 0 72px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(217, 208, 193, 1);
+  border-style: solid;
+  border-width: 1px 0;
+  justify-content: center;
+}
+
+.home-thq-heart-elm.home-thq-heart-elm {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  place-items: center;
+  color: rgb(184, 55, 37);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.home-thq-servicebenefit-elm.home-thq-servicebenefit-elm {
+  gap: 18px;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+}
+
+.home-thq-servicedescription-elm.home-thq-servicedescription-elm {
+  gap: 7px;
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-text-elm27.home-thq-text-elm27 {
+  color: rgb(50, 42, 35);
+  height: auto;
+  font-size: 14px;
+  font-style: Semi Bold;
+  text-align: center;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.home-thq-housefavorites-elm.home-thq-housefavorites-elm {
+  gap: 40px;
+  display: flex;
+  padding: 96px 72px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-favoritedishes-elm.home-thq-favoritedishes-elm {
+  gap: 40px 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: visible;
+  align-self: stretch;
+  align-items: start;
+}
+
+.menu-category {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.menu-category>h2 {
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(217, 208, 193, 1);
+  color: rgb(50, 42, 35);
+  font-family: "DM Serif Display", "DM Serif Display Fallback", serif;
+  font-size: 36px;
+  font-weight: 400;
+}
+
+.home-thq-housefavorites-elm .home-thq-favoritedishes-elm>* {
+  width: auto;
+  min-width: 0;
+  flex: initial;
+}
+
+.home-thq-housefavorites-elm .home-thq-favoritedishes-elm>*>img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.menu-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.menu-card__image {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.menu-card__details {
+  display: flex;
+  gap: 12px;
+  padding-top: 24px;
+  flex-direction: column;
+}
+
+.menu-card__category {
+  color: rgb(184, 55, 37);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.menu-card__name-price {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.menu-card__name-price h3 {
+  color: rgb(50, 42, 35);
+  font-family: "DM Serif Display", "DM Serif Display Fallback", serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.menu-card__name-price>span {
+  color: rgb(184, 55, 37);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 17px;
+}
+
+.menu-card__details p {
+  color: rgb(119, 109, 97);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.home-thq-dishcard-elm1.home-thq-dishcard-elm1 {
+  width: 416px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.home-thq-dishphotography-elm1.home-thq-dishphotography-elm1 {
+  width: auto;
+  height: 300px;
+  align-self: stretch;
+}
+
+.home-thq-dishinformation-elm1.home-thq-dishinformation-elm1 {
+  gap: 12px;
+  display: flex;
+  padding: 24px 0 0;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-text-elm28.home-thq-text-elm28 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  font-size: 9px;
+  font-style: Semi Bold;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-dishandprice-elm1.home-thq-dishandprice-elm1 {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+
+.home-thq-text-elm29.home-thq-text-elm29 {
+  color: rgb(50, 42, 35);
+  height: auto;
+  font-size: 28px;
+  font-style: Regular;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm30.home-thq-text-elm30 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  font-size: 17px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm31.home-thq-text-elm31 {
+  color: rgb(119, 109, 97);
+  height: auto;
+  font-size: 13px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: 160%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-addtoorder-elm1.home-thq-addtoorder-elm1 {
+  display: flex;
+  padding: 6px 0 12px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(217, 208, 193, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  justify-content: space-between;
+}
+
+.home-thq-text-elm32.home-thq-text-elm32 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-addcontrol-elm1.home-thq-addcontrol-elm1 {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(184, 55, 37, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 100px;
+  justify-content: center;
+}
+
+.home-thq-plus-elm1.home-thq-plus-elm1 {
+  width: 14px;
+  height: 14px;
+}
+
+.home-thq-dishcard-elm2.home-thq-dishcard-elm2 {
+  width: 416px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.home-thq-dishphotography-elm2.home-thq-dishphotography-elm2 {
+  width: auto;
+  height: 300px;
+  align-self: stretch;
+}
+
+.home-thq-dishinformation-elm2.home-thq-dishinformation-elm2 {
+  gap: 12px;
+  display: flex;
+  padding: 24px 0 0;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-text-elm33.home-thq-text-elm33 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  font-size: 9px;
+  font-style: Semi Bold;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-dishandprice-elm2.home-thq-dishandprice-elm2 {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+
+.home-thq-text-elm34.home-thq-text-elm34 {
+  color: rgb(50, 42, 35);
+  height: auto;
+  font-size: 28px;
+  font-style: Regular;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm35.home-thq-text-elm35 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  font-size: 17px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm36.home-thq-text-elm36 {
+  color: rgb(119, 109, 97);
+  height: auto;
+  font-size: 13px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: 160%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-addtoorder-elm2.home-thq-addtoorder-elm2 {
+  display: flex;
+  padding: 6px 0 12px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(217, 208, 193, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  justify-content: space-between;
+}
+
+.home-thq-text-elm37.home-thq-text-elm37 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-addcontrol-elm2.home-thq-addcontrol-elm2 {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(184, 55, 37, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 100px;
+  justify-content: center;
+}
+
+.home-thq-plus-elm2.home-thq-plus-elm2 {
+  width: 14px;
+  height: 14px;
+}
+
+.home-thq-dishcard-elm3.home-thq-dishcard-elm3 {
+  width: 416px;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.home-thq-dishphotography-elm3.home-thq-dishphotography-elm3 {
+  width: auto;
+  height: 300px;
+  align-self: stretch;
+}
+
+.home-thq-dishinformation-elm3.home-thq-dishinformation-elm3 {
+  gap: 12px;
+  display: flex;
+  padding: 24px 0 0;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-text-elm38.home-thq-text-elm38 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  font-size: 9px;
+  font-style: Semi Bold;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-dishandprice-elm3.home-thq-dishandprice-elm3 {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+
+.home-thq-text-elm39.home-thq-text-elm39 {
+  color: rgb(50, 42, 35);
+  height: auto;
+  font-size: 28px;
+  font-style: Regular;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm40.home-thq-text-elm40 {
+  color: rgb(184, 55, 37);
+  height: auto;
+  font-size: 17px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-text-elm41.home-thq-text-elm41 {
+  color: rgb(119, 109, 97);
+  height: auto;
+  font-size: 13px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: 160%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-addtoorder-elm3.home-thq-addtoorder-elm3 {
+  display: flex;
+  padding: 6px 0 12px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(217, 208, 193, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  justify-content: space-between;
+}
+
+.home-thq-text-elm42.home-thq-text-elm42 {
+  color: rgba(184, 55, 37, 1);
+  height: auto;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-addcontrol-elm3.home-thq-addcontrol-elm3 {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(184, 55, 37, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 100px;
+  justify-content: center;
+}
+
+.home-thq-plus-elm3.home-thq-plus-elm3 {
+  width: 14px;
+  height: 14px;
+}
+
+.home-thq-orderinginvitationandfooter-elm.home-thq-orderinginvitationandfooter-elm {
+  gap: 40px;
+  display: flex;
+  padding: 72px 72px 28px;
+  overflow: visible;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+  background-color: rgba(184, 55, 37, 1);
+}
+
+.home-thq-text-elm43.home-thq-text-elm43 {
+  color: rgb(248, 244, 234);
+  height: auto;
+  font-size: 43px;
+  font-style: Regular;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-finalorderinginvitation-elm.home-thq-finalorderinginvitation-elm {
+  display: flex;
+  padding: 0 0 24px;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+
+.home-thq-invitationmessage-elm.home-thq-invitationmessage-elm {
+  gap: 16px;
+  width: min(100%, 720px);
+  min-width: 0;
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.home-thq-text-elm44.home-thq-text-elm44 {
+  color: rgb(248, 244, 234);
+  height: auto;
+  font-size: clamp(42px, 7.1vw, 82px);
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: DM Serif Display, DM Serif Display Fallback;
+  font-weight: 400;
+  line-height: 103%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-footerrule-elm.home-thq-footerrule-elm {
+  width: auto;
+  height: 1px;
+  align-self: stretch;
+  background-color: rgba(248, 244, 234, 0.4);
+}
+
+.home-thq-footerinformation-elm.home-thq-footerinformation-elm {
+  display: flex;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+
+.home-thq-brandsignoff-elm.home-thq-brandsignoff-elm {
+  gap: 12px;
+  width: min(100%, 480px);
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.home-thq-text-elm45.home-thq-text-elm45 {
+  color: rgb(248, 244, 234);
+  height: auto;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter, Inter Fallback;
+  font-weight: 400;
+  line-height: 170%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+
+.home-thq-explorelinks-elm.home-thq-explorelinks-elm {
+  gap: 14px;
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-contactlinks-elm.home-thq-contactlinks-elm {
+  gap: 14px;
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.home-thq-sociallinks-elm.home-thq-sociallinks-elm {
+  gap: 18px;
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+}
+
+.home-thq-legalinformation-elm.home-thq-legalinformation-elm {
+  display: flex;
+  padding: 24px 0 0;
+  overflow: hidden;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(248, 244, 234, 0.4000000059604645);
+  border-style: solid;
+  border-width: 1px 0 0;
+  justify-content: space-between;
+}
+
+.home-thq-legallinks-elm.home-thq-legallinks-elm {
+  gap: 24px;
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+  display: flex;
+  overflow: hidden;
+  align-items: flex-start;
+}
+
+.home-link.home-link {
+  display: contents;
+}
+
+.home-container8.home-container8 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+
+.home-icon1.home-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+
+.home-text.home-text {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+@media (max-width: 900px) {
+  .home-thq-favoritedishes-elm.home-thq-favoritedishes-elm {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .home-container8.home-container8 {
+    display: none;
+  }
+
+  .home-thq-navigation-elm.home-thq-navigation-elm {
+    min-height: 64px;
+    padding: 0 24px;
+  }
+
+  .home-thq-primarynavigation-elm.home-thq-primarynavigation-elm {
+    gap: 16px;
+  }
+
+  .home-thq-text-elm12.home-thq-text-elm12 {
+    font-size: 24px;
+  }
+
+  .home-thq-text-elm13.home-thq-text-elm13 {
+    display: none;
+  }
+
+  .home-thq-housefavorites-elm.home-thq-housefavorites-elm {
+    padding: 64px 24px;
+  }
+
+  .home-thq-favoritedishes-elm.home-thq-favoritedishes-elm {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.reservation-dialog {
+  width: min(1120px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  background: rgb(248, 244, 234);
+  color: rgb(50, 42, 35);
+  box-shadow: 0 24px 80px rgba(31, 24, 18, 0.28);
+}
+
+.reservation-dialog::backdrop {
+  background: rgba(30, 25, 20, 0.6);
+  backdrop-filter: blur(3px);
+}
+
+.reservation-layout {
+  display: grid;
+  min-height: 640px;
+  grid-template-columns: minmax(270px, 0.82fr) minmax(0, 1.18fr);
+}
+
+.reservation-intro {
+  display: flex;
+  min-height: 100%;
+  padding: 48px;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: rgb(184, 55, 37);
+  color: rgb(248, 244, 234);
+}
+
+.reservation-brand {
+  font-family: "DM Serif Display", "DM Serif Display Fallback", serif;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+}
+
+.reservation-kicker {
+  margin-top: auto;
+  padding-top: 80px;
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+}
+
+.reservation-intro h2 {
+  max-width: 390px;
+  padding: 24px 0;
+  font-family: "DM Serif Display", "DM Serif Display Fallback", serif;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 400;
+  line-height: 0.98;
+}
+
+.reservation-intro>p:not(.reservation-kicker) {
+  max-width: 380px;
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.reservation-hours {
+  display: flex;
+  margin-top: 64px;
+  padding-top: 18px;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid rgba(248, 244, 234, 0.4);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 12px;
+}
+
+.reservation-hours span:first-child {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.reservation-form-panel {
+  position: relative;
+  padding: 72px 48px 40px;
+}
+
+.reservation-form-panel>h2 {
+  padding-right: 60px;
+  font-family: "DM Serif Display", "DM Serif Display Fallback", serif;
+  font-size: 42px;
+  font-weight: 400;
+}
+
+.reservation-subtitle {
+  margin: 8px 0 32px;
+  color: rgb(119, 109, 97);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 13px;
+}
+
+.reservation-close {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  padding: 8px;
+  border: 1px solid rgba(217, 208, 193, 1);
+  color: rgb(50, 42, 35);
+  cursor: pointer;
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 12px;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.reservation-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+}
+
+.reservation-time-row {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.reservation-fields label {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  font-family: Inter, Inter Fallback, sans-serif;
+}
+
+.reservation-fields label>span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.reservation-fields label small {
+  color: rgb(119, 109, 97);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.reservation-field-wide {
+  grid-column: 1 / -1;
+}
+
+.reservation-fields input,
+.reservation-fields select,
+.reservation-fields textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid rgba(217, 208, 193, 1);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.35);
+  color: rgb(50, 42, 35);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 13px;
+}
+
+.reservation-fields input,
+.reservation-fields select {
+  min-height: 44px;
+}
+
+.reservation-fields textarea {
+  resize: vertical;
+}
+
+.reservation-submit-row {
+  display: flex;
+  margin-top: 24px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.reservation-submit-row>p {
+  max-width: 230px;
+  color: rgb(119, 109, 97);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.reservation-submit {
+  display: flex;
+  min-height: 48px;
+  padding: 0 20px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border: 0;
+  background: rgb(184, 55, 37);
+  color: rgb(248, 244, 234);
+  cursor: pointer;
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.reservation-status {
+  margin-top: 16px;
+  color: rgb(119, 109, 97);
+  font-family: Inter, Inter Fallback, sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .reservation-dialog {
+    width: min(560px, calc(100vw - 24px));
+    max-height: calc(100dvh - 24px);
+  }
+
+  .reservation-layout {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reservation-intro {
+    min-height: 240px;
+    padding: 28px;
+  }
+
+  .reservation-kicker {
+    padding-top: 40px;
+  }
+
+  .reservation-intro h2 {
+    max-width: 340px;
+    padding: 12px 0;
+    font-size: 42px;
+  }
+
+  .reservation-hours {
+    margin-top: 24px;
+  }
+
+  .reservation-form-panel {
+    padding: 32px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .reservation-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reservation-time-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reservation-field-wide {
+    grid-column: auto;
+  }
+
+  .reservation-submit-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .reservation-submit-row>p {
+    max-width: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .home-thq-navigation-elm.home-thq-navigation-elm {
+    padding: 0 16px;
+  }
+
+  .home-thq-text-elm12.home-thq-text-elm12 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .home-thq-mainhero-elm.home-thq-mainhero-elm {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 32px 40px 48px;
+  }
+
+  .home-thq-heromessage-elm.home-thq-heromessage-elm {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .home-thq-text-elm17.home-thq-text-elm17 {
+    font-size: clamp(64px, 11vw, 84px);
+  }
+
+  .home-thq-herofoodcomposition-elm.home-thq-herofoodcomposition-elm {
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  .home-thq-homepageheading-elm.home-thq-homepageheading-elm {
+    padding: 24px 40px;
+  }
+
+  .home-thq-text-elm15.home-thq-text-elm15 {
+    font-size: 48px;
+  }
+
+  .home-thq-orderingdetails-elm.home-thq-orderingdetails-elm {
+    padding: 16px 40px;
+  }
+
+  .home-thq-housefavorites-elm.home-thq-housefavorites-elm {
+    gap: 32px;
+    padding: 72px 40px;
+  }
+
+  .home-thq-orderinginvitationandfooter-elm.home-thq-orderinginvitationandfooter-elm {
+    gap: 32px;
+    padding: 56px 40px 24px;
+  }
+
+  .home-thq-finalorderinginvitation-elm.home-thq-finalorderinginvitation-elm {
+    width: 100%;
+  }
+
+  .home-thq-text-elm44.home-thq-text-elm44 {
+    font-size: clamp(46px, 7vw, 68px);
+  }
+
+  .home-thq-footerinformation-elm.home-thq-footerinformation-elm {
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-thq-navigation-elm.home-thq-navigation-elm {
+    min-height: 64px;
+    padding: 0 24px;
+  }
+
+  .home-thq-text-elm12.home-thq-text-elm12 {
+    font-size: 24px;
+  }
+
+  .home-thq-text-elm13.home-thq-text-elm13 {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    display: flex;
+    transform: translateY(-50%);
+  }
+
+  .home-thq-primarynavigation-elm.home-thq-primarynavigation-elm {
+    position: absolute;
+    top: calc(100% + 1px);
+    right: 16px;
+    left: auto;
+    z-index: 51;
+    display: none;
+    width: min(220px, calc(100vw - 32px));
+    padding: 8px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    overflow: visible;
+    border: 1px solid rgba(217, 208, 193, 1);
+    background: rgb(248, 244, 234);
+    box-shadow: 0 12px 28px rgba(31, 24, 18, 0.16);
+  }
+
+  .home-thq-primarynavigation-elm.home-thq-primarynavigation-elm.is-open {
+    display: flex;
+  }
+
+  .home-thq-homenavigation-elm.home-thq-homenavigation-elm,
+  .home-thq-menunavigation-elm.home-thq-menunavigation-elm {
+    width: 100%;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .home-thq-primarynavigation-elm a {
+    display: block;
+    width: 100%;
+    padding: 12px;
+  }
+
+  .home-thq-homepageheading-elm.home-thq-homepageheading-elm {
+    padding: 20px 24px;
+  }
+
+  .home-thq-text-elm15.home-thq-text-elm15 {
+    font-size: 40px;
+  }
+
+  .home-thq-mainhero-elm.home-thq-mainhero-elm {
+    gap: 32px;
+    padding: 24px 24px 40px;
+  }
+
+  .home-thq-heromessage-elm.home-thq-heromessage-elm {
+    gap: 24px;
+  }
+
+  .home-thq-text-elm17.home-thq-text-elm17 {
+    font-size: clamp(48px, 13vw, 68px);
+  }
+
+  .home-thq-text-elm18.home-thq-text-elm18 {
+    font-size: 15px;
+  }
+
+  .home-thq-herofoodcomposition-elm.home-thq-herofoodcomposition-elm {
+    max-width: 500px;
+  }
+
+  .home-thq-kitchenseal-elm.home-thq-kitchenseal-elm {
+    width: 100px;
+    height: 104px;
+  }
+
+  .home-thq-text-elm24.home-thq-text-elm24 {
+    font-size: 23px;
+  }
+
+  .home-image.home-image {
+    aspect-ratio: 1.2 / 1;
+  }
+
+  .home-thq-text-elm26.home-thq-text-elm26 {
+    width: auto;
+    max-width: 190px;
+    line-height: 1.4;
+  }
+
+  .home-thq-orderingdetails-elm.home-thq-orderingdetails-elm {
+    gap: 12px;
+    padding: 16px 24px;
+  }
+
+  .home-thq-text-elm27.home-thq-text-elm27 {
+    font-size: 12px;
+    text-align: left;
+  }
+
+  .home-thq-housefavorites-elm.home-thq-housefavorites-elm {
+    gap: 32px;
+    padding: 56px 24px;
+  }
+
+  .menu-category>h2 {
+    font-size: 32px;
+  }
+
+  .menu-card__image {
+    height: 220px;
+  }
+
+  .home-thq-orderinginvitationandfooter-elm.home-thq-orderinginvitationandfooter-elm {
+    gap: 28px;
+    padding: 48px 24px 24px;
+  }
+
+  .home-thq-text-elm43.home-thq-text-elm43 {
+    font-size: 32px;
+  }
+
+  .home-thq-invitationmessage-elm.home-thq-invitationmessage-elm {
+    width: 100%;
+  }
+
+  .home-thq-text-elm44.home-thq-text-elm44 {
+    font-size: clamp(38px, 12vw, 50px);
+  }
+
+  .home-thq-footerinformation-elm.home-thq-footerinformation-elm {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-thq-brandsignoff-elm.home-thq-brandsignoff-elm {
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .home-thq-mainhero-elm.home-thq-mainhero-elm {
+    padding: 20px 20px 36px;
+  }
+
+  .home-thq-housefavorites-elm.home-thq-housefavorites-elm {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
